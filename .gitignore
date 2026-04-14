@@ -1,0 +1,5 @@
+# 스드메 앱
+node_modules
+dist
+.env
+.env.local
